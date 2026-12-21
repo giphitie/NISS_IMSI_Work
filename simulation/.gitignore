@@ -1,0 +1,14 @@
+# private data: never commit
+data/private/
+# simulation output while running (large); collected results go to results/
+runs/
+logs/
+# county-level estimates are too large for GitHub: attach county_estimates.zip to a Release instead
+results/*/estimates_county.csv.gz
+# R / RStudio / OS
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db
+__pycache__/
